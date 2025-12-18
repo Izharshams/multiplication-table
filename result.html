@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Multiplication Result</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+            background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+
+        .result-box {
+            width: 420px;
+            max-height: 85vh;
+            padding: 30px;
+            border-radius: 20px;
+            background: rgba(255,255,255,0.12);
+            backdrop-filter: blur(14px);
+            box-shadow: 0 25px 60px rgba(0,0,0,0.5);
+            overflow-y: auto;
+        }
+
+        .result-box h2 {
+            text-align: center;
+            color: #fff;
+            font-weight: 600;
+            margin-bottom: 20px;
+            letter-spacing: 1px;
+        }
+        #table-list {
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+        }
+
+        .table-row {
+            padding: 14px 18px;
+            border-radius: 14px;
+            font-size: 18px;
+            font-weight: 500;
+            color: #fff;
+            text-align: center;
+            animation: jump 1.6s ease-in-out infinite;
+        }
+        .table-row:nth-child(1) { animation-delay: 0s; background: linear-gradient(135deg,#ff6a00,#ee0979); }
+        .table-row:nth-child(2) { animation-delay: .15s; background: linear-gradient(135deg,#36d1dc,#5b86e5); }
+        .table-row:nth-child(3) { animation-delay: .3s; background: linear-gradient(135deg,#11998e,#38ef7d); }
+        .table-row:nth-child(4) { animation-delay: .45s; background: linear-gradient(135deg,#fc4a1a,#f7b733); }
+        .table-row:nth-child(5) { animation-delay: .6s; background: linear-gradient(135deg,#8e2de2,#4a00e0); }
+        .table-row:nth-child(6) { animation-delay: .75s; background: linear-gradient(135deg,#ff512f,#dd2476); }
+        .table-row:nth-child(7) { animation-delay: .9s; background: linear-gradient(135deg,#00c6ff,#0072ff); }
+        .table-row:nth-child(8) { animation-delay: 1.05s; background: linear-gradient(135deg,#f7971e,#ffd200); }
+        .table-row:nth-child(9) { animation-delay: 1.2s; background: linear-gradient(135deg,#56ab2f,#a8e063); }
+        .table-row:nth-child(10){ animation-delay: 1.35s; background: linear-gradient(135deg,#c31432,#240b36); }
+        @keyframes jump {
+            0%, 100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(-10px);
+            }
+        }
+
+        
+        .table-row:hover {
+            box-shadow: 0 0 20px rgba(255,255,255,0.6);
+            transform: scale(1.05);
+        }
+
+        
+        .result-box::-webkit-scrollbar {
+            width: 6px;
+        }
+        .result-box::-webkit-scrollbar-thumb {
+            background: linear-gradient(#4facfe,#00f2fe);
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="result-box">
+        <h2>Multiplication Table</h2>
+
+        
+        <div id="table">
+            <div class="table-row"></div>
+            
+        </div>
+    </div>
+<script src="./app.js"></script>
+</body>
+</html>

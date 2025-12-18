@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Multiplication Table</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+    <div class="table-box" id="tableBox">
+        <h2>Multiplication Table</h2>
+        <div class="input-group">
+            <label>Start From</label>
+            <input id="startFrom" type="number" placeholder="Enter Starting NO" onkeypress="if(event.key==='Enter'){submit()}">
+        </div>
+        <div class="input-group">
+            <label>Multiply By</label>
+            <input id="multiplyBy" type="number" placeholder="Enter multiply NO" onkeypress="if(event.key==='Enter'){submit()}">
+        </div>
+        <div class="input-group">
+            <label>End Till</label>
+            <input id="endTill" type="number" placeholder="Enter end NO" onkeypress="if(event.key==='Enter'){submit()}">
+        </div>
+        <button class="generate-btn" onclick="submit()">Generate Table</button>
+    </div>
+
+    <div class="result-box" id="resulBox">
+        <h2>Multiplication Table</h2>
+        <div id="table"></div>
+    </div>
+
+    <script src="./app.js">
+       
+    </script>
+
+</body>
+</html>
